@@ -1,0 +1,15 @@
+.center {
+    max-width: fit-content;
+    margin-inline: auto;
+}
+
+.grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-gap: 1.5rem;
+}
+
+.image{
+    width:100%;
+    max-width:300px;
+}
